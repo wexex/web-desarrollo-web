@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Webs para negocios locales · Landing y web corporativa</title>
+<meta name="description" content="Creamos landings y webs sencillas para negocios locales, con precio cerrado y plazo claro.">
+<style>
+  :root { --color: #2563eb; --oscuro: #14213d; --suave: #5b6578; --claro: #f3f6fc; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: system-ui, "Segoe UI", Roboto, sans-serif; color: var(--oscuro); line-height: 1.55; }
+  .aviso { background: #fff4d6; color: #7a5a00; text-align: center; font-size: 13px; padding: 8px; }
+  header { position: sticky; top: 0; background: #fff; border-bottom: 1px solid #e6eaf2; z-index: 5; }
+  .barra { display: flex; justify-content: space-between; align-items: center; max-width: 1000px; margin: auto; padding: 14px 24px; }
+  .marca { font-weight: 800; color: var(--color); }
+  nav a { margin-left: 18px; color: var(--oscuro); text-decoration: none; font-size: 14px; }
+  .hero { text-align: center; padding: 76px 24px 64px; background: linear-gradient(180deg, var(--claro), #fff); }
+  .hero h1 { font-size: clamp(28px, 5vw, 46px); margin: 0 0 14px; }
+  .hero p { color: var(--suave); font-size: 18px; max-width: 640px; margin: 0 auto 26px; }
+  .boton { display: inline-block; background: var(--color); color: #fff; padding: 14px 26px; border-radius: 8px; text-decoration: none; font-weight: 600; border: 0; cursor: pointer; font-size: 16px; }
+  section { max-width: 1000px; margin: auto; padding: 54px 24px; }
+  h2 { text-align: center; margin: 0 0 30px; font-size: 28px; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+  .tarjeta { border: 1px solid #e6eaf2; border-radius: 12px; padding: 22px; }
+  .tarjeta h3 { margin: 0 0 8px; }
+  .tarjeta p { margin: 0; color: var(--suave); font-size: 15px; }
+  .precio { font-size: 30px; font-weight: 800; color: var(--color); margin: 6px 0; }
+  .pasos { counter-reset: p; display: grid; gap: 14px; max-width: 640px; margin: auto; padding: 0; list-style: none; }
+  .pasos li { counter-increment: p; background: var(--claro); border-radius: 10px; padding: 14px 18px 14px 56px; position: relative; }
+  .pasos li::before { content: counter(p); position: absolute; left: 16px; top: 12px; width: 28px; height: 28px; border-radius: 50%; background: var(--color); color: #fff; text-align: center; line-height: 28px; font-weight: 700; }
+  details { border: 1px solid #e6eaf2; border-radius: 10px; padding: 14px 18px; max-width: 720px; margin: 0 auto 10px; }
+  summary { cursor: pointer; font-weight: 600; }
+  details p { color: var(--suave); margin: 10px 0 0; }
+  .contacto { background: var(--oscuro); color: #fff; max-width: none; text-align: center; }
+  .contacto a { color: #fff; }
+  .contacto .boton { background: #fff; color: var(--oscuro); margin-top: 8px; }
+  footer { text-align: center; color: var(--suave); font-size: 13px; padding: 22px; }
+  @media (max-width: 640px) { nav { display: none; } }
+</style>
+</head>
+<body>
+<div class="aviso">⚠️ Web en construcción: textos, precios y datos de contacto son orientativos.</div>
+
+<header>
+  <div class="barra">
+    <div class="marca">Webs para negocios</div>
+    <nav>
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Cómo trabajamos</a>
+      <a href="#precios">Precios</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <h1>Tu negocio, con una web que trae clientes</h1>
+  <p>Landings y webs sencillas para negocios locales. Precio cerrado, plazo claro y todo explicado sin tecnicismos.</p>
+  <a class="boton" href="#contacto">Pide presupuesto sin compromiso</a>
+</div>
+
+<section id="servicios">
+  <h2>Qué hacemos</h2>
+  <div class="rejilla">
+    <div class="tarjeta"><h3>🎯 Landing page</h3><p>Una sola página con un objetivo: que te llamen o te escriban.</p></div>
+    <div class="tarjeta"><h3>🏪 Web de negocio local</h3><p>Horarios, mapa, servicios y contacto. Ideal para restaurantes, talleres y clínicas.</p></div>
+    <div class="tarjeta"><h3>🔧 Mejora de tu web</h3><p>Si ya tienes una, la ponemos al día: móvil, velocidad y textos.</p></div>
+  </div>
+  <p style="text-align:center;margin-top:22px"><a href="https://wexex.github.io/demo-web-restaurante/">Ver una web de muestra: restaurante →</a></p>
+</section>
+
+<section id="proceso" style="background:#fff">
+  <h2>Cómo trabajamos</h2>
+  <ol class="pasos">
+    <li><strong>Hablamos.</strong> Nos cuentas qué haces y qué necesitas.</li>
+    <li><strong>Presupuesto cerrado.</strong> Con lo que incluye y lo que no.</li>
+    <li><strong>Te enseñamos la web.</strong> La ves en un enlace antes de dar el visto bueno.</li>
+    <li><strong>Publicamos y te ayudamos.</strong> Y te explicamos cómo cambiar lo básico.</li>
+  </ol>
+</section>
+
+<section id="precios">
+  <h2>Precios orientativos</h2>
+  <div class="rejilla">
+    <div class="tarjeta"><h3>Landing</h3><div class="precio">desde 49 €</div><p>Una página, formulario o WhatsApp, adaptada a móvil.</p></div>
+    <div class="tarjeta"><h3>Web de negocio</h3><div class="precio">desde 150 €</div><p>3-5 secciones: servicios, horarios, mapa y contacto.</p></div>
+    <div class="tarjeta"><h3>Extras</h3><div class="precio">a consultar</div><p>Reservas, carta editable, galería, textos legales...</p></div>
+  </div>
+  <p style="text-align:center;color:var(--suave);font-size:14px;margin-top:16px">Precios de partida; el importe final se cierra antes de empezar.</p>
+</section>
+
+<section id="preguntas">
+  <h2>Preguntas frecuentes</h2>
+  <details><summary>¿Cuánto tarda?</summary><p>Una landing, de 3 a 7 días. Una web de negocio, de 1 a 2 semanas, según lo rápido que tengamos tus textos y fotos.</p></details>
+  <details><summary>¿Tengo que pagar mantenimiento?</summary><p>No es obligatorio. Si quieres que nos encarguemos de cambios y avisos, se ofrece aparte y a precio claro.</p></details>
+  <details><summary>¿Y si no tengo fotos ni textos?</summary><p>Te ayudamos a prepararlos o usamos unos provisionales para que veas cómo queda.</p></details>
+  <details><summary>¿Puedo cambiar cosas después?</summary><p>Sí. Cambios pequeños (un horario, un precio) se hacen rápido.</p></details>
+</section>
+
+<section id="contacto" class="contacto">
+  <h2>Hablemos</h2>
+  <p>Cuéntanos qué negocio tienes y qué te gustaría que hiciera tu web.</p>
+  <p><a href="mailto:contacto@ejemplo.com">contacto@ejemplo.com</a> · WhatsApp de ejemplo: +00 000 000 000</p>
+  <p style="font-size:13px;opacity:.8">(Datos de contacto de ejemplo hasta tener la web oficial.)</p>
+  <a class="boton" href="mailto:contacto@ejemplo.com?subject=Presupuesto%20de%20web">Escribir ahora</a>
+</section>
+
+<footer>© <span id="anio"></span> · Webs para negocios locales</footer>
+<script>document.getElementById("anio").textContent = new Date().getFullYear();</script>
+</body>
+</html>
