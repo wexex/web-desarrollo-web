@@ -4,7 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Webs para negocios locales · Landing y web corporativa</title>
-<meta name="description" content="Creamos landings y webs sencillas para negocios locales, con precio cerrado y plazo claro.">
+<meta name="description" content="Creamos landings y webs sencillas para negocios locales: restaurantes, talleres, clínicas y tiendas. Precio cerrado, plazo claro y versión para móvil.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="Webs para negocios locales · Precio cerrado y plazo claro">
+<meta property="og:description" content="Landings y webs sencillas para restaurantes, talleres, clínicas y tiendas. Pide presupuesto sin compromiso.">
+<meta name="theme-color" content="#2563eb">
 <style>
   :root { --color: #2563eb; --oscuro: #14213d; --suave: #5b6578; --claro: #f3f6fc; }
   * { box-sizing: border-box; }
@@ -19,7 +24,7 @@
   .hero h1 { font-size: clamp(28px, 5vw, 46px); margin: 0 0 14px; }
   .hero p { color: var(--suave); font-size: 18px; max-width: 640px; margin: 0 auto 26px; }
   .boton { display: inline-block; background: var(--color); color: #fff; padding: 14px 26px; border-radius: 8px; text-decoration: none; font-weight: 600; border: 0; cursor: pointer; font-size: 16px; }
-  section { max-width: 1000px; margin: auto; padding: 54px 24px; }
+  section { max-width: 1000px; margin: auto; padding: 54px 24px; scroll-margin-top: 70px; }
   h2 { text-align: center; margin: 0 0 30px; font-size: 28px; }
   .rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
   .tarjeta { border: 1px solid #e6eaf2; border-radius: 12px; padding: 22px; }
@@ -36,7 +41,20 @@
   .contacto a { color: #fff; }
   .contacto .boton { background: #fff; color: var(--oscuro); margin-top: 8px; }
   footer { text-align: center; color: var(--suave); font-size: 13px; padding: 22px; }
-  @media (max-width: 640px) { nav { display: none; } }
+  .para { text-align: center; }
+  .para .icono { font-size: 34px; display: block; margin-bottom: 6px; }
+  .incluye { max-width: 720px; margin: 0 auto; padding: 0; list-style: none; display: grid; gap: 10px; }
+  .incluye li { background: var(--claro); border-radius: 10px; padding: 12px 16px 12px 44px; position: relative; }
+  .incluye li::before { content: "✓"; position: absolute; left: 16px; color: var(--color); font-weight: 800; }
+  .quienes { max-width: 720px; text-align: center; }
+  .quienes p { color: var(--suave); font-size: 17px; }
+  .wasa-flotante { position: fixed; right: 16px; bottom: 16px; z-index: 20; background: #25a244; color: #fff; text-decoration: none;
+    font-weight: 700; padding: 13px 18px; border-radius: 999px; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+  @media (max-width: 640px) {
+    .barra { flex-direction: column; gap: 6px; padding: 10px 16px; }
+    nav { display: flex; overflow-x: auto; max-width: 100%; white-space: nowrap; padding-bottom: 2px; }
+    nav a { margin: 0 10px; }
+  }
 </style>
 </head>
 <body>
@@ -47,9 +65,10 @@
     <div class="marca">Webs para negocios</div>
     <nav>
       <a href="#servicios">Servicios</a>
-      <a href="#proceso">Cómo trabajamos</a>
+      <a href="#ejemplos">Ejemplos</a>
       <a href="#precios">Precios</a>
       <a href="#preguntas">Preguntas</a>
+      <a href="#quienes">Quiénes somos</a>
       <a href="#contacto">Contacto</a>
     </nav>
   </div>
@@ -68,7 +87,24 @@
     <div class="tarjeta"><h3>🏪 Web de negocio local</h3><p>Horarios, mapa, servicios y contacto. Ideal para restaurantes, talleres y clínicas.</p></div>
     <div class="tarjeta"><h3>🔧 Mejora de tu web</h3><p>Si ya tienes una, la ponemos al día: móvil, velocidad y textos.</p></div>
   </div>
-  <p style="text-align:center;margin-top:22px"><a class="boton" href="https://wexex.github.io/demo-web-restaurante/" target="_blank" rel="noopener">Ver una web de muestra: restaurante →</a></p>
+</section>
+
+<section id="paraquien" style="background:#fff">
+  <h2>Para quién es</h2>
+  <div class="rejilla" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
+    <div class="tarjeta para"><span class="icono">🍽️</span><h3>Restaurantes y bares</h3><p>Carta, horarios, mapa y reservas por WhatsApp.</p></div>
+    <div class="tarjeta para"><span class="icono">🔧</span><h3>Talleres y servicios</h3><p>Qué haces, cuánto cuesta y cómo pedir cita.</p></div>
+    <div class="tarjeta para"><span class="icono">🩺</span><h3>Clínicas y consultas</h3><p>Equipo, tratamientos y cita por teléfono o WhatsApp.</p></div>
+    <div class="tarjeta para"><span class="icono">🛍️</span><h3>Tiendas pequeñas</h3><p>Catálogo sencillo que se actualiza desde una hoja.</p></div>
+  </div>
+</section>
+
+<section id="ejemplos">
+  <h2>Ejemplos</h2>
+  <div class="rejilla">
+    <div class="tarjeta"><h3>🍽️ Web de restaurante</h3><p>Una demo con carta, horarios y contacto. Puedes cambiar colores y formas para ver cómo se adapta a cada negocio.</p><p style="margin-top:14px"><a class="boton" href="https://wexex.github.io/demo-web-restaurante/" target="_blank" rel="noopener">Ver la demo →</a></p></div>
+    <div class="tarjeta"><h3>📊 Apps de Google Sheets</h3><p>Otra web nuestra: hojas que trabajan solas (recordatorios, inventario, facturas) para ahorrar tiempo en el día a día.</p><p style="margin-top:14px"><a class="boton" href="https://wexex.github.io/web-apps-sheets/" target="_blank" rel="noopener">Ver la web →</a></p></div>
+  </div>
 </section>
 
 <section id="proceso" style="background:#fff">
@@ -79,6 +115,16 @@
     <li><strong>Te enseñamos la web.</strong> La ves en un enlace antes de dar el visto bueno.</li>
     <li><strong>Publicamos y te ayudamos.</strong> Y te explicamos cómo cambiar lo básico.</li>
   </ol>
+</section>
+
+<section id="incluye">
+  <h2>Qué incluye siempre</h2>
+  <ul class="incluye">
+    <li>Versión para móvil: se ve bien en cualquier pantalla.</li>
+    <li>Te explicamos con calma qué son el dominio y el alojamiento, y cómo se publican.</li>
+    <li>Un cambio pequeño gratis después de publicar.</li>
+    <li>Presupuesto cerrado: sabes lo que pagas antes de empezar.</li>
+  </ul>
 </section>
 
 <section id="precios">
@@ -93,10 +139,17 @@
 
 <section id="preguntas">
   <h2>Preguntas frecuentes</h2>
-  <details><summary>¿Cuánto tarda?</summary><p>Una landing, de 3 a 7 días. Una web de negocio, de 1 a 2 semanas, según lo rápido que tengamos tus textos y fotos.</p></details>
+  <details><summary>¿Cuánto tarda?</summary><p>Una landing, de 1 a 3 días. Una web de negocio, de 3 a 7 días, según lo rápido que tengamos tus textos y fotos.</p></details>
+  <details><summary>¿Qué incluye el precio?</summary><p>El diseño, la versión para móvil, la publicación y un cambio pequeño después. Lo que no entre se te dice antes, en el presupuesto.</p></details>
   <details><summary>¿Tengo que pagar mantenimiento?</summary><p>No es obligatorio. Si quieres que nos encarguemos de cambios y avisos, se ofrece aparte y a precio claro.</p></details>
   <details><summary>¿Y si no tengo fotos ni textos?</summary><p>Te ayudamos a prepararlos o usamos unos provisionales para que veas cómo queda.</p></details>
   <details><summary>¿Puedo cambiar cosas después?</summary><p>Sí. Cambios pequeños (un horario, un precio) se hacen rápido.</p></details>
+</section>
+
+<section id="quienes" class="quienes">
+  <h2>Quiénes somos</h2>
+  <p>Somos un pequeño equipo que ayuda a negocios locales a tener una web clara, rápida y que funcione bien en el móvil.</p>
+  <p>Trabajamos con herramientas actuales y automatización, y por eso podemos darte precio cerrado y plazos cortos. Antes de empezar te confirmamos el alcance y el precio, y todo te lo explicamos sin tecnicismos.</p>
 </section>
 
 <section id="contacto" class="contacto">
@@ -107,6 +160,8 @@
   <a class="boton" href="tel:+34623612658">Llamar ahora</a>
   <a class="boton" style="background:#25a244;color:#fff" href="https://wa.me/34623612658?text=Hola%2C%20quiero%20presupuesto%20para%20mi%20web" target="_blank" rel="noopener">Enviar por WhatsApp</a>
 </section>
+
+<a class="wasa-flotante" href="https://wa.me/34623612658?text=Hola%2C%20quiero%20presupuesto%20para%20mi%20web" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">💬 WhatsApp</a>
 
 <footer>© <span id="anio"></span> · Webs para negocios locales</footer>
 <script>document.getElementById("anio").textContent = new Date().getFullYear();</script>
