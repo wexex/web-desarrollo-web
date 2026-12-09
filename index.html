@@ -169,5 +169,9 @@
 
 <footer>© <span id="anio"></span> · Desarrollo web para negocios locales</footer>
 <script>document.getElementById("anio").textContent = new Date().getFullYear();</script>
+<script>
+// Si la web se ve dentro de otra (Mesa de trabajo), los enlaces a nuestras demos se abren en el mismo marco
+if (window.self !== window.top) document.querySelectorAll('a[href^="https://wexex.github.io/"]').forEach(function (a) { a.removeAttribute("target"); });
+</script>
 </body>
 </html>
