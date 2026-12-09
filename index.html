@@ -42,7 +42,9 @@
   .contacto .boton { background: #fff; color: var(--oscuro); margin-top: 8px; }
   footer { text-align: center; color: var(--suave); font-size: 13px; padding: 22px; }
   .para { text-align: center; }
-  .para .icono { font-size: 34px; display: block; margin-bottom: 6px; }
+  .para img { width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 8px; display: block; margin-bottom: 12px; }
+  .galeria { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+  .galeria img { width: 100%; aspect-ratio: 16/10; object-fit: cover; border-radius: 10px; display: block; }
   .incluye { max-width: 720px; margin: 0 auto; padding: 0; list-style: none; display: grid; gap: 10px; }
   .incluye li { background: var(--claro); border-radius: 10px; padding: 12px 16px 12px 44px; position: relative; }
   .incluye li::before { content: "✓"; position: absolute; left: 16px; color: var(--color); font-weight: 800; }
@@ -93,10 +95,25 @@
 <section id="paraquien" style="background:#fff">
   <h2>A quién va dirigido</h2>
   <div class="rejilla" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">
-    <div class="tarjeta para"><span class="icono">🍽️</span><h3>Restaurantes y bares</h3><p>Carta, horarios, ubicación y reservas por WhatsApp.</p></div>
-    <div class="tarjeta para"><span class="icono">🔧</span><h3>Talleres y servicios</h3><p>Descripción de servicios, tarifas y solicitud de cita.</p></div>
-    <div class="tarjeta para"><span class="icono">🩺</span><h3>Clínicas y consultas</h3><p>Equipo, tratamientos y solicitud de cita por teléfono o WhatsApp.</p></div>
-    <div class="tarjeta para"><span class="icono">🛍️</span><h3>Comercios locales</h3><p>Catálogo sencillo, actualizable desde una hoja de cálculo.</p></div>
+    <div class="tarjeta para"><img src="img/restaurante-1.jpg" alt="Restaurante con mesas de madera y ventanales" loading="lazy"><h3>Restaurantes y bares</h3><p>Carta, horarios, ubicación y reservas por WhatsApp.</p></div>
+    <div class="tarjeta para"><img src="img/taller-1.jpg" alt="Taller mecánico limpio y ordenado" loading="lazy"><h3>Talleres y servicios</h3><p>Descripción de servicios, tarifas y solicitud de cita.</p></div>
+    <div class="tarjeta para"><h3>Clínicas y consultas</h3><p>Equipo, tratamientos y solicitud de cita por teléfono o WhatsApp.</p></div>
+    <div class="tarjeta para"><img src="img/tienda-1.jpg" alt="Tienda de barrio con estanterías de productos" loading="lazy"><h3>Comercios locales</h3><p>Catálogo sencillo, actualizable desde una hoja de cálculo.</p></div>
+  </div>
+</section>
+
+<section id="ejemplos">
+  <h2>Ejemplos de negocios</h2>
+  <div class="galeria">
+    <img src="img/restaurante-2.jpg" alt="Barra de tapas con azulejos sevillanos" loading="lazy">
+    <img src="img/restaurante-3.jpg" alt="Clientes comiendo en un restaurante sevillano" loading="lazy">
+    <img src="img/restaurante-4.jpg" alt="Plato servido en la mesa de un restaurante" loading="lazy">
+    <img src="img/taller-2.jpg" alt="Mecánico revisando un coche con una lámpara" loading="lazy">
+    <img src="img/taller-3.jpg" alt="Recepción de un taller con mostrador" loading="lazy">
+    <img src="img/taller-4.jpg" alt="Herramientas colgadas en la pared de un taller" loading="lazy">
+    <img src="img/tienda-2.jpg" alt="Dependienta atendiendo en una panadería" loading="lazy">
+    <img src="img/tienda-3.jpg" alt="Mostrador con vitrina de bollería y pan" loading="lazy">
+    <img src="img/tienda-4.jpg" alt="Vista general de una panadería-cafetería" loading="lazy">
   </div>
 </section>
 
@@ -160,9 +177,9 @@
 </section>
 
 <div class="flotantes">
-  <a class="flotante llamar" href="tel:+34623612658" aria-label="Llamar por teléfono">📞 Llamar</a>
-  <a class="flotante correo" href="mailto:hola.wexex@gmail.com?subject=Solicitud%20de%20presupuesto" aria-label="Enviar un correo electrónico">✉️ Correo</a>
-  <a class="flotante wasa" href="https://wa.me/34623612658?text=Buenos%20d%C3%ADas%2C%20me%20gustar%C3%ADa%20solicitar%20un%20presupuesto%20para%20mi%20p%C3%A1gina%20web." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">💬 WhatsApp</a>
+  <a class="flotante llamar" href="tel:+34623612658" aria-label="Llamar por teléfono">Llamar</a>
+  <a class="flotante correo" href="mailto:hola.wexex@gmail.com?subject=Solicitud%20de%20presupuesto" aria-label="Enviar un correo electrónico">Correo</a>
+  <a class="flotante wasa" href="https://wa.me/34623612658?text=Buenos%20d%C3%ADas%2C%20me%20gustar%C3%ADa%20solicitar%20un%20presupuesto%20para%20mi%20p%C3%A1gina%20web." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">WhatsApp</a>
 </div>
 
 <footer>© <span id="anio"></span> · Desarrollo web para negocios locales</footer>
